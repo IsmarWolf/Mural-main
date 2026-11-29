@@ -34,3 +34,7 @@ fly deploy
 ## Tecnologias
 
 Python, Django 4.2, gunicorn, whitenoise, dj-database-url, Docker, Fly.io.
+
+## Licença
+
+[PolyForm Noncommercial 1.0.0](LICENSE.md): livre para usar, estudar e modificar para fins não comerciais. Uso comercial ou venda não é permitido sem autorização.
